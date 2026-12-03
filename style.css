@@ -24,7 +24,7 @@ a:hover{color:#99f6e4}
 .topnav a.current{background:#238636;color:#fff;border-color:#238636}
 .topnav .ext{margin-left:auto}
 main{padding:28px 48px 72px;max-width:1180px;margin:0 auto}
-header{border-bottom:1px solid #30363d;padding-bottom:16px;margin-bottom:24px}
+header{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px 28px 22px;margin-bottom:28px}
 header h1{font-size:28px;line-height:1.5;margin:8px 0 10px;color:#f0f6fc}
 .kicker{font-size:13px;letter-spacing:.11em;color:#3ee089}
 .status{font-size:13px;color:#8b9bab}
